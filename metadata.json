@@ -1,0 +1,7 @@
+{
+  "name": "Gemini TTS Studio",
+  "description": "A high-end Text-to-Speech application powered by Gemini 2.5 Flash, featuring professional voices, real-time waveform visualization, and multi-speaker dialogue synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
